@@ -77,11 +77,11 @@
             "id": 156061229,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T12:43:32Z",
+            "last_commit": "2026-11-28T07:41:12Z",
             "open_issues": 210,
             "owner": "FabricMC",
             "repo": "fabric-api",
-            "stars": 3219,
+            "stars": 3222,
             "topics": [
               "fabric",
               "java",
@@ -217,7 +217,7 @@
             "open_issues": 156,
             "owner": "shedaniel",
             "repo": "cloth-config",
-            "stars": 262,
+            "stars": 263,
             "topics": [
               "fabricmc",
               "library",
@@ -974,7 +974,7 @@
             "open_issues": 230,
             "owner": "minecraft-dev",
             "repo": "MinecraftDev",
-            "stars": 1829,
+            "stars": 1830,
             "topics": [
               "architectury",
               "bukkit",
@@ -1003,7 +1003,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:31:21.319Z",
+    "last_updated": "2026-11-28T18:18:19.308Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Fabric libraries and tools - contributions welcome",
