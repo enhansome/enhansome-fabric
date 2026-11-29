@@ -19,7 +19,7 @@
             "open_issues": 115,
             "owner": "SpongePowered",
             "repo": "Mixin",
-            "stars": 1741,
+            "stars": 1742,
             "topics": [
               "annotations",
               "asm",
@@ -529,7 +529,7 @@
             "language": "Java",
             "license": "MIT",
             "last_commit": "2025-07-18T07:36:58Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "Moulberry",
             "repo": "MixinConstraints",
             "stars": 57,
@@ -710,7 +710,7 @@
             "language": "Java",
             "license": "MIT",
             "last_commit": "2026-11-27T08:37:34Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "bernie-g",
             "repo": "geckolib",
             "stars": 851,
@@ -1003,7 +1003,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:18:19.308Z",
+    "last_updated": "2026-11-29T18:46:16.073Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Fabric libraries and tools - contributions welcome",
