@@ -19,7 +19,7 @@
             "open_issues": 115,
             "owner": "SpongePowered",
             "repo": "Mixin",
-            "stars": 1749,
+            "stars": 1750,
             "topics": [
               "annotations",
               "asm",
@@ -81,7 +81,7 @@
             "open_issues": 220,
             "owner": "FabricMC",
             "repo": "fabric-api",
-            "stars": 3250,
+            "stars": 3251,
             "topics": [
               "fabric",
               "java",
@@ -277,7 +277,7 @@
             "language": "Java",
             "license": "NOASSERTION",
             "last_commit": "2026-12-23T23:07:20Z",
-            "open_issues": 246,
+            "open_issues": 248,
             "owner": "VazkiiMods",
             "repo": "Patchouli",
             "stars": 396,
@@ -971,7 +971,7 @@
             "language": "Kotlin",
             "license": "LGPL-3.0",
             "last_commit": "2026-12-24T10:55:37Z",
-            "open_issues": 238,
+            "open_issues": 239,
             "owner": "minecraft-dev",
             "repo": "MinecraftDev",
             "stars": 1839,
@@ -1003,7 +1003,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T18:18:36.075Z",
+    "last_updated": "2027-01-02T16:56:59.565Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Fabric libraries and tools - contributions welcome",
